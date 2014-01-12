@@ -1,4 +1,3 @@
-
     from i3pystatus import Status, Module
 
     class ShutdownButton(Module):
@@ -12,6 +11,8 @@
     status = Status(standalone=True)
     # ...
     status.register(ShutdownButton())
+
+"\uF3A9" is a shutdown button with iconic fonts.
 
 dmenu_runstate looks like this (for me):
 
