@@ -1,6 +1,6 @@
 * [[Home]]
 * Snippets
-    * [Restart reminder](wiki/Restart-reminder)
-    * [Shutdown menu](wiki/Shutdown-Menu)
+    * [[Restart-reminder]]
+    * [[Shutdown-Menu]]
 * Configuration examples
-    * [Mail](wiki/Mail-examples)
+    * [[Mail|Mail-examples]]
