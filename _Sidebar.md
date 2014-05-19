@@ -1,4 +1,4 @@
-* [Home](wiki/Home)
+* [[Home]]
 * Snippets
     * [Restart reminder](wiki/Restart-reminder)
     * [Shutdown menu](wiki/Shutdown-Menu)
